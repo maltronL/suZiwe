@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "668043728601",
+    "project_id": "suziwe-7b746",
+    "storage_bucket": "suziwe-7b746.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:668043728601:android:6fa89e33a1b36bfb8610c8",
+        "android_client_info": {
+          "package_name": "com.example.suziwe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmUtya6Jt8NQXQakCfCe4OqnWoXPyiJ-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
